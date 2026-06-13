@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Rafaan.R | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      color: white;
+      margin-bottom: 60px;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+    }
+
+    .project-header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .project-header h2 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .emoji {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    .project-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-description {
+      color: #666;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .features {
+      margin: 20px 0;
+      padding: 15px;
+      background: #f5f5f5;
+      border-radius: 10px;
+    }
+
+    .features h4 {
+      color: #333;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .features ul {
+      list-style: none;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .features li {
+      margin: 5px 0;
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .features li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #667eea;
+      font-weight: bold;
+    }
+
+    .project-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      text-align: center;
+      flex: 1;
+      min-width: 120px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+    }
+
+    .btn-secondary {
+      background: #f0f0f0;
+      color: #333;
+      border: 2px solid #ddd;
+    }
+
+    .btn-secondary:hover {
+      background: #e0e0e0;
+      border-color: #667eea;
+    }
+
+    footer {
+      text-align: center;
+      color: white;
+      padding: 30px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      margin-top: 60px;
+    }
+
+    .stats {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-bottom: 60px;
+      color: white;
+      text-align: center;
+    }
+
+    .stat-item h3 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .stat-item p {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-links {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>👨‍💻 Mohamed Rafaan.R</h1>
+      <p>Freelance Web Developer | Creative Solutions</p>
+    </header>
+
+    <div class="stats">
+      <div class="stat-item">
+        <h3>2+</h3>
+        <p>Projects</p>
+      </div>
+      <div class="stat-item">
+        <h3>100%</h3>
+        <p>Responsive</p>
+      </div>
+      <div class="stat-item">
+        <h3>Live</h3>
+        <p>On GitHub Pages</p>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      <!-- E-Commerce Store -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="emoji">🛍️</div>
+          <h2>E-Commerce Store</h2>
+        </div>
+        <div class="project-body">
+          <p class="project-description">
+            A fully functional single-page e-commerce store with complete CRUD operations for product management.
+          </p>
+          <div class="features">
+            <h4>✨ Features:</h4>
+            <ul>
+              <li>Add, Edit & Delete Products</li>
+              <li>Shopping Cart System</li>
+              <li>QR Payment Integration</li>
+              <li>Persistent localStorage</li>
+              <li>Responsive Design</li>
+              <li>Modern UI with Gradients</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a href="ecommerce-store.html" class="btn btn-primary">View Project</a>
+            <a href="https://github.com/mohamedrafaan17-netizen/Rafaan-Freelancer-/blob/main/ecommerce-store.html" class="btn btn-secondary">Source Code</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Joke Generator -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="emoji">😂</div>
+          <h2>Joke Generator</h2>
+        </div>
+        <div class="project-body">
+          <p class="project-description">
+            A fun joke generator that fetches random jokes from an external API with multiple categories and sharing options.
+          </p>
+          <div class="features">
+            <h4>✨ Features:</h4>
+            <ul>
+              <li>3 Joke Categories</li>
+              <li>External API Integration</li>
+              <li>Share to Clipboard</li>
+              <li>Social Media Sharing</li>
+              <li>Loading Animations</li>
+              <li>Error Handling</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a href="joke-generator.html" class="btn btn-primary">View Project</a>
+            <a href="https://github.com/mohamedrafaan17-netizen/Rafaan-Freelancer-/blob/main/joke-generator.html" class="btn btn-secondary">Source Code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Mohamed Rafaan.R. All rights reserved.</p>
+      <p style="margin-top: 10px; opacity: 0.8;">
+        <a href="https://github.com/mohamedrafaan17-netizen" style="color: white;">GitHub</a> | 
+        <a href="https://github.com/mohamedrafaan17-netizen/Rafaan-Freelancer-" style="color: white;">Repository</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
